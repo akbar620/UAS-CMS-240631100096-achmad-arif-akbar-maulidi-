@@ -6,9 +6,9 @@ Proyek UAS Pemrograman CMS, Program Studi Pendidikan Informatika, Universitas Tr
 
 | | |
 |---|---|
-| Nama | [Achmad Arif Akbar Maulidi] |
-| NIM | [240631100096] |
-| Kelas | [5C] |
+| Nama | [isi nama] |
+| NIM | [isi NIM] |
+| Kelas | [5B / 5C] |
 | Dosen | Krisna Raditya Pratama, M.Pd. |
 | Tema | Aplikasi Pencatatan Pengeluaran Mahasiswa (ditambah pemasukan) |
 
@@ -16,7 +16,7 @@ Repositori: [isi link GitHub]
 
 ## Tampilan Aplikasi
 
-![Tampilan Dompet Mahasiswa](dashboard.png)
+[tempel tangkapan layar: dashboard, tambah, ubah, hapus]
 
 ## Latar Belakang
 
